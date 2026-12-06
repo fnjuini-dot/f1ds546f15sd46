@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T03:31:12.315Z",
+  "generatedAt": "2026-12-06T12:38:52.201Z",
   "sites": [
     {
       "url": "https://www.kearney.com/",
-      "checkedAt": "2026-12-06T03:31:06.997Z",
+      "checkedAt": "2026-12-06T12:38:48.966Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
       "httpStatus": 200,
       "pageOk": true,
       "sslExpiresAt": "2027-02-16T05:44:22.000Z",
-      "sslDaysLeft": 73,
+      "sslDaysLeft": 72,
       "sslIssuer": "Let's Encrypt",
       "sslSerial": "053A6A0ADC3DD03F4FDB97565B20FE312362",
       "sslState": "ok"
     },
     {
       "url": "https://www.de.kearney.com/",
-      "checkedAt": "2026-12-06T03:31:07.165Z",
+      "checkedAt": "2026-12-06T12:38:49.153Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -31,7 +31,7 @@
     },
     {
       "url": "https://www.es.kearney.com/",
-      "checkedAt": "2026-12-06T03:31:09.482Z",
+      "checkedAt": "2026-12-06T12:38:49.242Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -45,7 +45,7 @@
     },
     {
       "url": "https://www.jp.kearney.com/",
-      "checkedAt": "2026-12-06T03:31:09.612Z",
+      "checkedAt": "2026-12-06T12:38:49.451Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -59,7 +59,7 @@
     },
     {
       "url": "https://www.kearney.cn/",
-      "checkedAt": "2026-12-06T03:31:09.941Z",
+      "checkedAt": "2026-12-06T12:38:49.614Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -73,21 +73,21 @@
     },
     {
       "url": "https://www.kearney.co.kr/",
-      "checkedAt": "2026-12-06T03:31:10.164Z",
+      "checkedAt": "2026-12-06T12:38:49.980Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
       "httpStatus": 200,
       "pageOk": true,
       "sslExpiresAt": "2027-01-31T10:43:49.000Z",
-      "sslDaysLeft": 57,
+      "sslDaysLeft": 56,
       "sslIssuer": "Google Trust Services",
       "sslSerial": "B98A8F64067C6F2913F9156E2835B927",
       "sslState": "ok"
     },
     {
       "url": "https://www.middle-east.kearney.com/",
-      "checkedAt": "2026-12-06T03:31:10.240Z",
+      "checkedAt": "2026-12-06T12:38:50.080Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -101,7 +101,7 @@
     },
     {
       "url": "https://www.prokura.com/",
-      "checkedAt": "2026-12-06T03:31:10.544Z",
+      "checkedAt": "2026-12-06T12:38:50.623Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -115,21 +115,21 @@
     },
     {
       "url": "https://www.jp.prokura.com/",
-      "checkedAt": "2026-12-06T03:31:11.521Z",
+      "checkedAt": "2026-12-06T12:38:51.439Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
       "httpStatus": 200,
       "pageOk": true,
       "sslExpiresAt": "2027-02-08T04:19:24.000Z",
-      "sslDaysLeft": 65,
+      "sslDaysLeft": 64,
       "sslIssuer": "Let's Encrypt",
       "sslSerial": "05FC4C9FB260ECE98EA0EAD0A9056AD28A76",
       "sslState": "ok"
     },
     {
       "url": "https://www.de.prokura.com/",
-      "checkedAt": "2026-12-06T03:31:12.313Z",
+      "checkedAt": "2026-12-06T12:38:52.198Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
