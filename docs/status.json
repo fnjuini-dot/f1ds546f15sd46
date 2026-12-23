@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T01:11:31.438Z",
+  "generatedAt": "2026-12-23T07:16:41.022Z",
   "sites": [
     {
       "url": "https://www.kearney.com/",
-      "checkedAt": "2026-12-23T01:11:28.861Z",
+      "checkedAt": "2026-12-23T07:16:39.589Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -17,7 +17,7 @@
     },
     {
       "url": "https://www.de.kearney.com/",
-      "checkedAt": "2026-12-23T01:11:28.995Z",
+      "checkedAt": "2026-12-23T07:16:39.708Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -31,7 +31,7 @@
     },
     {
       "url": "https://www.es.kearney.com/",
-      "checkedAt": "2026-12-23T01:11:29.226Z",
+      "checkedAt": "2026-12-23T07:16:39.811Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -45,7 +45,7 @@
     },
     {
       "url": "https://www.jp.kearney.com/",
-      "checkedAt": "2026-12-23T01:11:29.327Z",
+      "checkedAt": "2026-12-23T07:16:39.890Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -59,7 +59,7 @@
     },
     {
       "url": "https://www.kearney.cn/",
-      "checkedAt": "2026-12-23T01:11:29.479Z",
+      "checkedAt": "2026-12-23T07:16:39.978Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -73,7 +73,7 @@
     },
     {
       "url": "https://www.kearney.co.kr/",
-      "checkedAt": "2026-12-23T01:11:29.705Z",
+      "checkedAt": "2026-12-23T07:16:40.142Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -87,7 +87,7 @@
     },
     {
       "url": "https://www.middle-east.kearney.com/",
-      "checkedAt": "2026-12-23T01:11:29.853Z",
+      "checkedAt": "2026-12-23T07:16:40.300Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -101,7 +101,7 @@
     },
     {
       "url": "https://www.prokura.com/",
-      "checkedAt": "2026-12-23T01:11:30.136Z",
+      "checkedAt": "2026-12-23T07:16:40.532Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
@@ -115,21 +115,21 @@
     },
     {
       "url": "https://www.jp.prokura.com/",
-      "checkedAt": "2026-12-23T01:11:30.756Z",
+      "checkedAt": "2026-12-23T07:16:40.872Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
       "httpStatus": 200,
       "pageOk": true,
       "sslExpiresAt": "2027-02-08T04:19:24.000Z",
-      "sslDaysLeft": 48,
+      "sslDaysLeft": 47,
       "sslIssuer": "Let's Encrypt",
       "sslSerial": "05FC4C9FB260ECE98EA0EAD0A9056AD28A76",
       "sslState": "ok"
     },
     {
       "url": "https://www.de.prokura.com/",
-      "checkedAt": "2026-12-23T01:11:31.435Z",
+      "checkedAt": "2026-12-23T07:16:41.020Z",
       "dnsOk": true,
       "tlsOk": true,
       "httpOk": true,
